@@ -1,0 +1,12 @@
+node_modules
+.npm-cache
+.tmp
+.git
+.env
+.env.production
+.env.production.example
+.env.local
+.env.development
+coverage
+.DS_Store
+generated
